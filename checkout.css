@@ -1,0 +1,122 @@
+body {
+  background-color: #fdeef1;
+  font-family: 'Aboreto', cursive;
+  margin: 0;
+  padding: 0;
+}
+
+.checkout-container {
+  width: 80%;
+  max-width: 700px;
+  margin: 50px auto;
+  background-color: #fdeef1;
+  text-align: center;
+}
+
+.checkout-title {
+  font-size: 1.8rem;
+  letter-spacing: 2px;
+  margin-bottom: 40px;
+}
+
+.input-box {
+  background: #fff;
+  border: 1px solid #ccc;
+  border-radius: 50px;
+  padding: 15px 25px;
+  margin-bottom: 20px;
+  text-align: left;
+  position: relative;
+}
+
+.input-box label {
+  font-size: 0.8rem;
+  display: block;
+  margin-bottom: 5px;
+}
+
+.input-box input {
+  width: 100%;
+  border: none;
+  outline: none;
+  background: none;
+  font-size: 0.9rem;
+}
+
+.default {
+  position: absolute;
+  right: 25px;
+  top: 15px;
+  font-size: 0.8rem;
+  color: gray;
+}
+
+.product-item {
+  background: #e5a6b8;
+  color: #000;
+  display: flex;
+  align-items: center;
+  border-radius: 30px;
+  padding: 10px 20px;
+  margin-bottom: 15px;
+}
+
+.product-item img {
+  width: 60px;
+  height: 60px;
+  margin-right: 15px;
+}
+
+.details h4 {
+  margin: 0;
+  font-size: 1rem;
+  font-weight: bold;
+}
+
+.details p {
+  margin: 0;
+  font-size: 0.9rem;
+}
+
+.payment-box {
+  border: 1px solid #000;
+  border-radius: 20px;
+  padding: 15px;
+  margin-top: 25px;
+  text-align: left;
+}
+
+.payment-box .options {
+  margin-top: 10px;
+  font-weight: normal;
+}
+
+.payment-box .options label {
+  display: block;
+  font-size: 0.9rem;
+}
+
+.total-box h3 {
+  margin: 0;
+}
+
+.checkout-btn {
+  background-color: #a04c5d;
+  color: white;
+  border: none;
+  border-radius: 25px;
+  padding: 12px 40px;
+  margin-top: 25px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.checkout-btn:hover {
+  background-color: #000;
+}
+
+.footer-text {
+  margin-top: 40px;
+  letter-spacing: 2px;
+}
